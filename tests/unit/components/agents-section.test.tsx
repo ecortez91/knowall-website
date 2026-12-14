@@ -8,7 +8,7 @@ import AgentsSection, { agents } from '@/components/agents-section';
 /**
  * AgentsSection tests
  *
- * Requirements: agent-npubs (ADO 7572)
+ * Requirements: agent-npubs (ISSUE_URL)
  * - Agents with a public Nostr identity (Sallie, Poppie, Sammie) link to their profile
  * - Each agent's npub and hex key are the same key, and match our NIP-05 file
  * - Agents without one (Zaplie, the T-Minus-15 agents) show no Nostr link

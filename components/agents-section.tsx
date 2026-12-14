@@ -11,7 +11,8 @@ export interface Agent {
   image: string;
   embodiments: Embodiment[];
   // Public Nostr identity, for agents that have one (same pair as the team
-  // cards): npub for the profile link, hex for NIP-05 (public/.well-known/nostr.json).
+  // cards): npub for the profile link; the hex key is kept beside it so the
+  // unit tests can tie the card to public/.well-known/nostr.json (NIP-05).
   npub?: string;
   pubkey?: string;
 }
